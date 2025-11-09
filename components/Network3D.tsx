@@ -149,7 +149,7 @@ export default function Network3D() {
     let time = 0
 
     function animate() {
-      if (!ctx) return
+      if (!ctx || !canvas) return
       ctx.clearRect(0, 0, canvas.width, canvas.height)
 
       time += 0.01

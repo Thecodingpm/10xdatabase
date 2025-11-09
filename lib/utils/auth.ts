@@ -51,7 +51,7 @@ export function verifyToken(token: string, isRefresh = false): any {
 
 // Generate API key
 export function generateAPIKey(): string {
-  const prefix = 'sk_live_'
+  const prefix = '10xdb_'
   const randomBytes = Array.from({ length: 40 }, () => 
     Math.floor(Math.random() * 16).toString(16)
   ).join('')

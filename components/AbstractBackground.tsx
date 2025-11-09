@@ -30,7 +30,7 @@ export default function AbstractBackground() {
     }
 
     function draw() {
-      if (!ctx) return
+      if (!ctx || !canvas) return
       ctx.clearRect(0, 0, canvas.width, canvas.height)
 
       // Draw base grid - subtle dots only
